@@ -1,0 +1,6 @@
+@tarea_lab_05_HostAddress = http://localhost:5299
+
+GET {{tarea_lab_05_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
